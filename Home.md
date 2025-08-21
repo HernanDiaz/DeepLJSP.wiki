@@ -68,6 +68,7 @@ If you use this project in your research, please cite:
   author = {Hernan Diaz},
   title = {JobShopRL: A Modular Reinforcement Learning System for Job Shop Scheduling},
   year = {2023},
+  email = {hernan.diaz.rodriguez@gmail.com},
   url = {https://github.com/username/jobshop_rl}
 }
 ```
